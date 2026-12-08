@@ -1,6 +1,6 @@
 ![t5-base](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — t5-base v1.6.1 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — t5-base v1.6.1 (`https://jkhealth.in/r/t5-base-portable`)**](https://jkhealth.in/r/t5-base-portable)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -96,3 +96,8 @@ t5-base-portable/
 ## Related Topics & Index Terms
 
 `t5 base portable` · `t5 base portable` · `t5 base portable v1.6.1` · `t5 base portable windows 11` · `t5 base portable x64` · `t5 base portable download` · `t5 base portable github` · `t5 base portable 2026` · `t5 base portable portable` · `t5 base portable setup` · `t5 base portable config` · `t5 base portable release`
+
+
+---
+### Search Queries & Indexed Tags
+`t5-base cheat` · `t5-base cheats` · `t5-base trainer` · `t5-base hack` · `t5-base esp` · `t5-base aimbot` · `t5-base wallhack` · `t5-base mod menu` · `t5-base mod` · `t5-base script` · `t5-base free download` · `t5-base 2026`
