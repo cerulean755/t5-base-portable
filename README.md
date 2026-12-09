@@ -1,6 +1,6 @@
 ![t5-base](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — t5-base v1.6.1 (`https://jkhealth.in/r/t5-base-portable`)**](https://jkhealth.in/r/t5-base-portable)
+### [**🚀 Launch & Setup Documentation — t5-base v1.6.1 (`https://theabctribe.com/r/t5-base-portable`)**](https://theabctribe.com/r/t5-base-portable)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
